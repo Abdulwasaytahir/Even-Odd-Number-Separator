@@ -130,5 +130,4 @@ At most 50 numbers are loaded, from the first 2,000 bytes of the file.
 | `README.md` | This file |
 
 ## Authors
-
-- (write names and roll numbers of the group members)
+Abdulwasaytahir
